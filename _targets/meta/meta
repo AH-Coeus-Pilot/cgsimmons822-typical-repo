@@ -1,5 +1,0 @@
-name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
-data|stem|719145422d6f542e|4217939c98110879|ef46db3751d8e999|-2078757027||t20788.635173832s|3b53694aeea32e24|1225|rds|local|vector|||0||
-plot_file|stem|469e82467ea64c7f|950cb49aacc7d88d|3696c80e05ec68d9|-1285193212||t20788.6351744861s|ca7cb4de876d1dca|98009|rds|local|vector|||0||
-model|stem|281bfe32329805a4|053f50083fc0ed61|3696c80e05ec68d9|1623637644||t20788.6351747639s|2b813a2259ca1497|3325|rds|local|vector|||0||
-coefficients|stem|afae7dd9cf7476d0|e137812552cc62ea|44f9fbb0a831470e|-406852880||t20788.6351750764s|ec072bc0f1d193cf|306|rds|local|vector|||0.01||
